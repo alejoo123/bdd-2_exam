@@ -1,0 +1,5 @@
+.DS_Store
+globalshop/mysql_data/
+globalshop/data/
+abdd-2025-2/
+*.sock
